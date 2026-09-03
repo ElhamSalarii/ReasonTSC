@@ -22,10 +22,10 @@
 | 2025 | Enhancing Forecasting Accuracy in Dynamic Environments via PELT-Driven Drift Detection and Model Adaptation | Concept Drift, PELT, Selective Retraining | [PDF](https://arxiv.org/abs/2506.14133) |
 | 2025 | Informed Forecasting: Leveraging Auxiliary Knowledge to Boost LLM Performance on Time Series Forecasting | Covariate Integration, Prompting | [PDF](https://arxiv.org/abs/2505.10213) |
 | 2025 | Small Language Models: Survey, Measurements, and Insights | SLM, Survey, Edge AI | [PDF](https://arxiv.org/abs/2409.15790) |
-| 2024 | A survey of small language models[cite: 1] | SLM, Survey, Language Models | [PDF](https://arxiv.org/abs/2410.20011) |
-| 2024 | A comprehensive survey of small language models in the era of large language models: Techniques, enhancements, applications, collaboration with LLMs, and trustworthiness[cite: 1] | SLM, Survey, LLM Collaboration | [Link] |
-| 2024 | Time series analysis in the era of large language models: A survey[cite: 1] | LLM, Time Series, Survey | [Link] |
-| 2024 | aeon: a python toolkit for learning from time series[cite: 1] | Toolkit, Time Series, Python | [Link] |
+| 2024 | A survey of small language models | SLM, Survey, Language Models | [PDF](https://arxiv.org/abs/2410.20011) |
+| 2024 | A comprehensive survey of small language models in the era of large language models: Techniques, enhancements, applications, collaboration with LLMs, and trustworthiness | SLM, Survey, LLM Collaboration | [[PDF](https://arxiv.org/abs/2411.03350)] |
+| 2024 | Time series analysis in the era of large language models: A survey | LLM, Time Series, Survey | [PDF](https://www.semanticscholar.org/reader/13df472c3fe81bf1b615238fbd7884c8b45d8d1c) |
+| 2024 | aeon: a python toolkit for learning from time series | Toolkit, Time Series, Python | [PDF](https://arxiv.org/abs/2406.14231) |
 | 2024 | Chronos: Learning the Language of Time Series | Foundation Model, Quantization, T5 | [PDF](https://arxiv.org/abs/2403.07815) |
 | 2024 | MOMENT: A Family of Open Time-series Foundation Models | Foundation Model, Patching, Multi-Task | [PDF](https://arxiv.org/abs/2402.03885) |
 | 2024 | Time-LLM: Time series forecasting by reprogramming large language models | Reprogramming, LLM, Forecasting | [PDF](https://arxiv.org/abs/2310.01728) |
@@ -40,7 +40,7 @@
 | 2024 | Agentic Retrieval-Augmented Generation for Time Series Analysis | Agentic RAG, Multi-Agent, Prompt Pool | [PDF](https://arxiv.org/abs/2408.14484) |
 | 2024 | MultiCast: Zero-Shot Multivariate Time Series Forecasting Using LLMs | SAX, Interleaving, Zero-Shot | [PDF](https://doi.org/10.1109/ICDEW61823.2024.00021) |
 | 2024 | In-Context Fine-Tuning for Time-Series Foundation Models | In-Context Adaptation, Zero-Shot | [PDF](https://arxiv.org/abs/2410.24087) |
-| 2023 | Handling concept drift in global time series forecasting[cite: 1] | Concept Drift, Global Forecasting | [Link] |
+| 2023 | Handling concept drift in global time series forecasting | Concept Drift, Global Forecasting | [PDF](https://arxiv.org/abs/2304.01512) |
 | 2023 | A decoder-only foundation model for time-series forecasting | TimesFM, Decoder-only, Residual Tuning | [PDF](https://arxiv.org/abs/2310.10688) |
 | 2023 | A Time Series Is Worth 64 Words: Long-Term Forecasting with Transformers | PatchTST, Channel Independence, Patching | [PDF](https://arxiv.org/abs/2211.14730) |
 | 2023 | One Fits All: Power General Time Series Analysis by Pretrained LM | GPT4TS, Linear Head, Frozen Backbone | [PDF](https://arxiv.org/abs/2302.11939) |
@@ -53,12 +53,12 @@
 | 2023 | SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot | Pruning, Sparsity, One-shot | [PDF](https://arxiv.org/abs/2301.00774) |
 | 2023 | GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers | INT4, Hessian Quantization | [PDF](https://arxiv.org/abs/2210.17323) |
 | 2023 | Are Transformers Effective for Time Series Forecasting? | DLinear, NLinear, Baseline | [PDF](https://arxiv.org/abs/2205.13504) |
-| 2022 | Efficient transformers: A survey[cite: 1] | Efficient Transformers, Survey, Attention | [Link] |
+| 2022 | Efficient transformers: A survey | Efficient Transformers, Survey, Attention | [PDF](https://arxiv.org/abs/2009.06732) |
 | 2022 | Reversible instance normalization for accurate time-series forecasting against distribution shift | RevIN, Normalization, Non-stationarity | [PDF](https://openreview.net/forum?id=cGDAkQo1C0p) |
 | 2022 | Non-Stationary Transformers: Exploring the Stationarity in Time Series Forecasting | De-stationary Attention, Non-stationarity | [PDF](https://arxiv.org/abs/2205.14415) |
 | 2022 | LoRA: Low-rank adaptation of large language models | LoRA, PEFT, Parameter-Efficient | [PDF](https://arxiv.org/abs/2106.09685) |
-| 2021 | A short study on compressing decoder-based language models[cite: 1] | Compression, Decoder, Language Models | [PDF](https://arxiv.org/abs/2110.08460) |
-| 2021 | Long short-term transformer for online action detection[cite: 1] | Action Detection, Transformer, Vision | [Link] |
+| 2021 | A short study on compressing decoder-based language models | Compression, Decoder, Language Models | [PDF](https://arxiv.org/abs/2110.08460) |
+| 2021 | Long short-term transformer for online action detection | Action Detection, Transformer, Vision | [PDF](https://arxiv.org/abs/2107.03377) |
 | 2021 | Prefix-Tuning: Optimizing Continuous Prompts for Generation | Prefix-Tuning, PEFT, Virtual Tokens | [PDF](https://arxiv.org/abs/2101.00190) |
 | 2021 | The Power of Scale for Parameter-Efficient Prompt Tuning | Soft Prompt Tuning, Parameter-Efficient | [PDF](https://arxiv.org/abs/2104.08691) |
 | 2021 | Long-Short Transformer: Efficient Transformers for Language and Vision | Transformer-LS, Dynamic Projection | [PDF](https://arxiv.org/abs/2107.02192) |
@@ -70,5 +70,5 @@
 | 2019 | Parameter-efficient transfer learning for NLP | Bottleneck Adapters, PEFT | [PDF](https://arxiv.org/abs/1902.00751) |
 | 2017 | Attention is all you need | Transformer, Self-Attention | [PDF](https://arxiv.org/abs/1706.03762) |
 | 2015 | Distilling the knowledge in a neural network | Knowledge Distillation, Soft Targets | [PDF](https://arxiv.org/abs/1503.02531) |
-| 2015 | Time series analysis: forecasting and control | Time Series Classic, ARIMA | [Link](https://www.wiley.com/en-us/Time+Series+Analysis%3A+Forecasting+and+Control%2C+5th+Edition-p-9781118675021) |
-| 2013 | The analysis of time series: theory and practice | Time Series Classic, Spectral Analysis | [Link](https://link.springer.com/book/10.1007/978-1-4899-2925-9) |
+| 2015 | Time series analysis: forecasting and control | Time Series Classic, ARIMA | [PDF](https://www.wiley.com/en-us/Time+Series+Analysis%3A+Forecasting+and+Control%2C+5th+Edition-p-9781118675021) |
+| 2013 | The analysis of time series: theory and practice | Time Series Classic, Spectral Analysis | [PDF](https://link.springer.com/book/10.1007/978-1-4899-2925-9) |
