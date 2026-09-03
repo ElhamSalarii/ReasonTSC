@@ -23,7 +23,7 @@
 | 2025 | Informed Forecasting: Leveraging Auxiliary Knowledge to Boost LLM Performance on Time Series Forecasting | Covariate Integration, Prompting | [PDF](https://arxiv.org/abs/2505.10213) |
 | 2025 | Small Language Models: Survey, Measurements, and Insights | SLM, Survey, Edge AI | [PDF](https://arxiv.org/abs/2409.15790) |
 | 2024 | A survey of small language models | SLM, Survey, Language Models | [PDF](https://arxiv.org/abs/2410.20011) |
-| 2024 | A comprehensive survey of small language models in the era of large language models: Techniques, enhancements, applications, collaboration with LLMs, and trustworthiness | SLM, Survey, LLM Collaboration | [PDF](https://arxiv.org/abs/2411.03350)] |
+| 2024 | A comprehensive survey of small language models in the era of large language models: Techniques, enhancements, applications, collaboration with LLMs, and trustworthiness | SLM, Survey, LLM Collaboration | [PDF](https://arxiv.org/abs/2411.03350) |
 | 2024 | Time series analysis in the era of large language models: A survey | LLM, Time Series, Survey | [PDF](https://www.semanticscholar.org/reader/13df472c3fe81bf1b615238fbd7884c8b45d8d1c) |
 | 2024 | aeon: a python toolkit for learning from time series | Toolkit, Time Series, Python | [PDF](https://arxiv.org/abs/2406.14231) |
 | 2024 | Chronos: Learning the Language of Time Series | Foundation Model, Quantization, T5 | [PDF](https://arxiv.org/abs/2403.07815) |
